@@ -89,7 +89,7 @@
   revealEls.forEach((el) => revealObserver.observe(el));
 
   /* ------------------------------------------------------------------
-     Header "Çok Yakında" label: appears once the intro splash scrolls out
+     Header 
   ------------------------------------------------------------------ */
   const introSection = document.querySelector('.intro');
   const headerStatus = document.getElementById('header-status');
@@ -105,7 +105,17 @@
   }
 
   /* ------------------------------------------------------------------
-     Donut chart + counter animation (hero mockup)
+     Trend line drawing animation
+  ------------------------------------------------------------------ */
+  const trendPath = document.querySelector('.intro__trend path');
+  if (trendPath) {
+    const pathLength = trendPath.getTotalLength();
+    trendPath.style.strokeDasharray = pathLength;
+    trendPath.style.strokeDashoffset = pathLength;
+  }
+
+  /* ------------------------------------------------------------------
+    HERO Mockup
   ------------------------------------------------------------------ */
   const donut = document.querySelector('.donut');
 
