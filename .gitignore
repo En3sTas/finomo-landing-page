@@ -1,0 +1,13 @@
+# Local secrets / environment-specific config — never commit
+js/config.js
+.env
+.env.*
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Claude Code local session files (if present)
+.claude/

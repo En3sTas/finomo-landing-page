@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Finomo | Akıllı Bütçe ve Açık Bankacılık Uygulaması</title>
+<meta name="description" content="Finomo ile banka hesaplarınızı bağlayın, yapay zeka destekli analizlerle harcamalarınızı yönetin, bütçenizi zahmetsizce kontrol altına alın.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+  <div class="container header__inner">
+    <a href="#" class="logo">
+      <span class="logo__icon" aria-hidden="true">
+        <svg viewBox="0 0 100 100" width="32" height="32">
+          <rect width="100" height="100" rx="24" fill="var(--color-text)"/>
+          <path d="M24,76 L44,56 L55,65 L74,36" fill="none" stroke="var(--color-bg)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="87,18 63,28 85,44" fill="var(--color-bg)"/>
+        </svg>
+      </span>
+      <span class="logo__text">Finomo</span>
+    </a>
+    <span id="header-status" class="header__status">Çok Yakında</span>
+    <nav class="nav">
+      <button type="button" class="btn-notify btn-notify--header">Haberdar Ol</button>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Tema değiştir" title="Tema değiştir">
+        <span class="coin" aria-hidden="true">
+          <span class="coin__face coin__face--front">
+            <svg viewBox="0 0 100 100" width="18" height="18">
+              <path d="M24,76 L44,56 L55,65 L74,36" fill="none" stroke="#9c7a22" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+              <polygon points="87,18 63,28 85,44" fill="#9c7a22"/>
+            </svg>
+          </span>
+          <span class="coin__face coin__face--back">
+            <svg viewBox="0 0 100 100" width="18" height="18">
+              <path d="M24,76 L44,56 L55,65 L74,36" fill="none" stroke="#6a6a70" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+              <polygon points="87,18 63,28 85,44" fill="#6a6a70"/>
+            </svg>
+          </span>
+        </span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- Intro / Coming Soon Splash -->
+  <section class="intro">
+    <div class="intro__grid" aria-hidden="true"></div>
+    <div class="intro__glow" aria-hidden="true"></div>
+    <svg class="intro__trend" aria-hidden="true" viewBox="0 0 1000 400" preserveAspectRatio="none">
+      <path d="M0,340 C120,300 160,260 260,278 C360,296 420,160 520,190 C620,220 680,110 780,130 C860,146 920,70 1000,50"/>
+    </svg>
+
+    <div class="intro__brand">
+      <span class="intro__icon" aria-hidden="true">
+        <svg viewBox="0 0 100 100" width="60" height="60">
+          <rect width="100" height="100" rx="24" fill="var(--color-text)"/>
+          <path d="M24,76 L44,56 L55,65 L74,36" fill="none" stroke="var(--color-bg)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+          <polygon points="87,18 63,28 85,44" fill="var(--color-bg)"/>
+        </svg>
+      </span>
+      <span class="intro__wordmark">Finomo</span>
+    </div>
+    <h1 class="intro__headline">Tüm Finansal Hayatınız Tek Bir Yerde</h1>
+    <p class="intro__status"><span class="intro__status-dot" aria-hidden="true"></span>Çok Yakında</p>
+    <span class="intro__scroll" aria-hidden="true"><span class="intro__scroll-dot"></span></span>
+  </section>
+
+  <!-- Hero Section -->
+  <section class="hero container">
+    <div class="hero__text reveal">
+      <h2>Tüm Finansal Hayatınız Tek Bir Yerde</h2>
+      <h3>Zahmetsiz, Akıllı ve Otomatik Bütçe.</h3>
+      <p>Manuel veri girişine son verin. Banka hesaplarınızı bağlayın, harcamalarınızı yapay zeka ile otomatik analiz edin ve bütçenizi kolayca yönetin.</p>
+    </div>
+
+    <div class="hero__visual reveal">
+      <div class="mockup mockup--back" aria-hidden="true">
+        <div class="mockup__notch"></div>
+        <div class="mockup__screen">
+          <p class="app-section-title">Finansal İstatistikler</p>
+          <div class="app-stats">
+            <div class="app-stat">
+              <span>Toplam Gelir</span>
+              <b class="app-stat__value app-stat__value--up">₺18.500</b>
+            </div>
+            <div class="app-stat">
+              <span>Toplam Harcama</span>
+              <b class="app-stat__value app-stat__value--down">₺11.230</b>
+            </div>
+            <div class="app-stat">
+              <span>Kalan Bütçe</span>
+              <b class="app-stat__value">₺7.270</b>
+            </div>
+            <div class="app-stat">
+              <span>Harcama Oranı</span>
+              <b class="app-stat__value">%61</b>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mockup mockup--front">
+        <div class="mockup__notch"></div>
+        <div class="mockup__screen">
+          <p class="app-greeting">Merhaba, <strong>Kullanıcı</strong></p>
+
+          <div class="app-card">
+            <span class="app-card__label">Bugünkü Harcama</span>
+            <span class="app-card__value">₺248,50</span>
+          </div>
+
+          <p class="app-section-title">Kategorik Dağılım</p>
+
+          <svg class="donut" viewBox="0 0 120 120" width="120" height="120">
+            <circle class="donut__track" cx="60" cy="60" r="50"/>
+            <circle class="donut__seg" data-seg="1" cx="60" cy="60" r="50" stroke="var(--app-chart-1)"/>
+            <circle class="donut__seg" data-seg="2" cx="60" cy="60" r="50" stroke="var(--app-chart-2)"/>
+            <circle class="donut__seg" data-seg="3" cx="60" cy="60" r="50" stroke="var(--app-chart-3)"/>
+            <circle class="donut__seg" data-seg="4" cx="60" cy="60" r="50" stroke="var(--app-chart-4)"/>
+            <text class="donut__total" x="60" y="66" text-anchor="middle">100%</text>
+          </svg>
+
+          <ul class="mockup__legend">
+            <li><span class="dot dot--1"></span>Yemek <b data-count="32">0%</b></li>
+            <li><span class="dot dot--2"></span>Ulaşım <b data-count="28">0%</b></li>
+            <li><span class="dot dot--3"></span>Fatura <b data-count="15">0%</b></li>
+            <li><span class="dot dot--4"></span>Diğer <b data-count="25">0%</b></li>
+          </ul>
+
+          <nav class="app-nav" aria-hidden="true">
+            <span class="app-nav__icon">▦</span>
+            <span class="app-nav__icon">◐</span>
+            <span class="app-nav__fab">+</span>
+            <span class="app-nav__icon">▤</span>
+            <span class="app-nav__icon">⚙</span>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features container" id="features">
+    <h2 class="section-title reveal">Temel Özellikler</h2>
+    <div class="features__grid">
+
+      <article class="card reveal">
+        <span class="card__index" aria-hidden="true">01</span>
+        <div class="card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12a9 9 0 0 1-9 9 9 9 0 0 1-8.485-6"/>
+            <path d="M3 12a9 9 0 0 1 9-9 9 9 0 0 1 8.485 6"/>
+            <path d="M21 3v6h-6"/>
+            <path d="M3 21v-6h6"/>
+          </svg>
+        </div>
+        <h3>Tam Otomasyon</h3>
+        <p>Kobaküs API entegrasyonu ile banka hesap hareketlerinin anlık ve güvenli bir şekilde sisteme aktarılması.</p>
+      </article>
+
+      <article class="card reveal">
+        <span class="card__index" aria-hidden="true">02</span>
+        <div class="card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="7" y="7" width="10" height="10" rx="1.5"/>
+            <circle cx="12" cy="12" r="2"/>
+            <path d="M4 10v4M20 10v4M10 4h4M10 20h4"/>
+          </svg>
+        </div>
+        <h3>Yapay Zeka Desteği</h3>
+        <p>Harcama alışkanlıklarını analiz eden ve kişiselleştirilmiş tasarruf stratejileri sunan akıllı finansal asistan.</p>
+      </article>
+
+      <article class="card reveal">
+        <span class="card__index" aria-hidden="true">03</span>
+        <div class="card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="5" width="18" height="16" rx="2"/>
+            <path d="M3 10h18"/>
+            <path d="M8 3v4M16 3v4"/>
+            <path d="M9 15l2 2 4-4"/>
+          </svg>
+        </div>
+        <h3>Sabit Gider ve Taksit Yönetimi</h3>
+        <p>Gelecekteki borçların öngörülmesi ve gelişmiş planlama özellikleriyle bütçe disiplininin sağlanması.</p>
+      </article>
+
+      <article class="card reveal">
+        <span class="card__index" aria-hidden="true">04</span>
+        <div class="card__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2"/>
+            <path d="M3 9h18"/>
+            <path d="M9 21V9"/>
+          </svg>
+        </div>
+        <h3>Sade ve Kolay Arayüz</h3>
+        <p>Karmaşadan uzak, anlaşılır ve kullanıcı dostu deneyim.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Target Audience Section -->
+  <section class="audience container" id="audience">
+    <h2 class="section-title reveal">Kimler İçin Tasarlandı?</h2>
+
+    <div class="tabs reveal">
+      <div class="tabs__list" role="tablist" aria-label="Hedef kitle sekmeleri">
+        <button class="tabs__btn is-active" role="tab" aria-selected="true" data-tab="students">Üniversite Öğrencileri</button>
+        <button class="tabs__btn" role="tab" aria-selected="false" data-tab="professionals">Genç Profesyoneller</button>
+        <button class="tabs__btn" role="tab" aria-selected="false" data-tab="freelancers">Freelancer &amp; Girişimciler</button>
+        <button class="tabs__btn" role="tab" aria-selected="false" data-tab="families">Aileler</button>
+      </div>
+
+      <div class="tabs__panels">
+        <div class="tabs__panel is-active" id="students" role="tabpanel">
+          <div class="tabpanel__grid">
+            <div class="tabpanel__text">
+              <h3>Üniversite Öğrencileri</h3>
+              <p>Kısıtlı bütçe ve KYK kredisi yönetimi.</p>
+              <ul class="tabpanel__list">
+                <li>KYK kredisi takibi</li>
+                <li>Harçlık ve burs yönetimi</li>
+                <li>Kısıtlı bütçe planlaması</li>
+              </ul>
+            </div>
+            <div class="tabpanel__visual">
+              <span class="tabpanel__badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 9l10-5 10 5-10 5-10-5z"/>
+                  <path d="M6 11v5c0 1.5 2.5 3 6 3s6-1.5 6-3v-5"/>
+                  <path d="M22 9v6"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="tabs__panel" id="professionals" role="tabpanel">
+          <div class="tabpanel__grid">
+            <div class="tabpanel__text">
+              <h3>Genç Profesyoneller (Beyaz Yakalılar)</h3>
+              <p>Kredi kartı taksit sarmalından çıkış ve gelir-gider dengesi.</p>
+              <ul class="tabpanel__list">
+                <li>Kredi kartı taksit takibi</li>
+                <li>Gelir-gider dengesi analizi</li>
+                <li>Birikim hedefleri belirleme</li>
+              </ul>
+            </div>
+            <div class="tabpanel__visual">
+              <span class="tabpanel__badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="7" width="18" height="13" rx="2"/>
+                  <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                  <path d="M3 12h18"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="tabs__panel" id="freelancers" role="tabpanel">
+          <div class="tabpanel__grid">
+            <div class="tabpanel__text">
+              <h3>Freelancer &amp; Girişimciler</h3>
+              <p>Düzensiz gelirlerin takibi ve şahsi harcamaların kontrolü.</p>
+              <ul class="tabpanel__list">
+                <li>Düzensiz gelir takibi</li>
+                <li>Şahsi / iş harcaması ayrımı</li>
+                <li>Vergi dönemi planlaması</li>
+              </ul>
+            </div>
+            <div class="tabpanel__visual">
+              <span class="tabpanel__badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="10" rx="1.5"/>
+                  <path d="M2 18h20"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="tabs__panel" id="families" role="tabpanel">
+          <div class="tabpanel__grid">
+            <div class="tabpanel__text">
+              <h3>Aileler</h3>
+              <p>Aylık gider düzenlemesi ve birikim planlaması.</p>
+              <ul class="tabpanel__list">
+                <li>Aylık gider düzenlemesi</li>
+                <li>Ortak bütçe yönetimi</li>
+                <li>Birikim planlaması</li>
+              </ul>
+            </div>
+            <div class="tabpanel__visual">
+              <span class="tabpanel__badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 11l9-7 9 7"/>
+                  <path d="M5 10v9a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-9"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="cta-final container reveal">
+    <h2>Bütçenizi yönetmenin en akıllı yolu çok yakında sizlerle.</h2>
+    <p>Finomo şu anda geliştirme aşamasında. İlk sizin haberiniz olsun.</p>
+    <button type="button" class="btn-notify">Haberdar Ol</button>
+  </section>
+
+</main>
+
+<!-- Notify Me Modal -->
+<div id="notify-modal" class="modal" aria-hidden="true">
+  <div class="modal__overlay" data-modal-close></div>
+  <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="notify-modal-title">
+    <button type="button" class="modal__close" data-modal-close aria-label="Kapat">&times;</button>
+    <h3 id="notify-modal-title">Haberdar Ol</h3>
+    <p>Finomo yayına girdiğinde ilk senin haberin olsun. E-postanı bırak, yeter.</p>
+    <form id="notify-form" class="notify-form" novalidate>
+      <input type="email" id="notify-email" name="email" placeholder="ornek@eposta.com" required autocomplete="email">
+      <input type="text" id="notify-company" name="company" class="notify-form__honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit" class="btn-notify notify-form__submit">Gönder</button>
+    </form>
+    <p id="notify-message" class="notify-form__message" role="status"></p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="#" class="logo logo--footer">Finomo</a>
+    <p class="footer__contact">
+      Destek için: <a href="mailto:support@finomo.app">support@finomo.app</a>
+    </p>
+    <p class="footer__copy">&copy; 2026 Finomo. Tüm hakları saklıdır.</p>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
